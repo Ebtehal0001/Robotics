@@ -1,7 +1,7 @@
 # ---------------------------------------------------------------------------- #   
 # CS1424 Course Project: Autonomous Pick-and-Place & Navigation (VEX EXP)
 # Language: VEXcode EXP Python
-# Team Structure: Group A (A1, A2, A3) + Group B (B1, B2, B3) halimah alasmari 
+# Team Structure: Group A (A1, A2, A3) + Group B (B1, B2, B3) 
 # ---------------------------------------------------------------------------- #
 
 from vex import *
